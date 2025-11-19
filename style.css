@@ -1,0 +1,128 @@
+/* ---------- GLOBAL ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+}
+
+/* ---------- MAIN CONTAINER ---------- */
+.container {
+    text-align: center;
+    padding: 25px;
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 40px rgba(0, 238, 255, 0.2);
+    animation: fadeIn 1s ease;
+}
+
+/* ---------- TITLES ---------- */
+.title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #00eaff;
+    text-shadow: 0 0 15px #00eaff;
+}
+
+.subtitle {
+    font-size: 1rem;
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+
+/* ---------- BOARD ---------- */
+.board {
+    width: 330px;
+    height: 330px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.10);
+    backdrop-filter: blur(6px);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    font-weight: bold;
+    color: #00f2ff;
+    box-shadow: 0 0 15px rgba(0, 242, 255, 0.3);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cell:hover {
+    transform: scale(1.08);
+    background: rgba(0, 255, 255, 0.15);
+}
+
+/* ---------- BUTTONS ---------- */
+.controls button {
+    padding: 12px 22px;
+    margin: 10px;
+    border: none;
+    border-radius: 12px;
+    background: #00eaff;
+    color: #000;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 15px #00eaff;
+}
+
+.controls button:hover {
+    background: #00c2d8;
+    transform: translateY(-3px);
+}
+
+/* ---------- GAME STATUS ---------- */
+.status {
+    margin-top: 18px;
+    font-size: 1.2rem;
+    text-shadow: 0 0 8px #ffffff80;
+}
+
+/* ---------- SIGNATURE ---------- */
+.signature {
+    position: fixed;
+    bottom: 18px;
+    right: 25px;
+    font-size: 14px;
+    opacity: 0.85;
+    letter-spacing: 1.5px;
+    color: #00eaff;
+    text-shadow: 0 0 12px #00eaff;
+    font-weight: 600;
+}
+
+.signature span {
+    color: #fff;
+    text-shadow: 0 0 10px #ffffff;
+    font-weight: 700;
+}
+
+/* ---------- ANIMATION ---------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
